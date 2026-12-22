@@ -32,7 +32,7 @@
 
 ```text
 使用 $skill-installer 安装这个 Skill：
-https://github.com/jiezeng2004-design/XJTU-Codex-Theme/tree/main/skills/codex-skin-maker
+https://github.com/yistar04/XJTU-Codex-Theme/tree/main/skills/codex-skin-maker
 ```
 
 安装后重新打开 Codex，使新 Skill 被发现。

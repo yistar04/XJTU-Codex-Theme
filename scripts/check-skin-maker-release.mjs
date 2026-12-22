@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const officialRepository = "https://github.com/jiezeng2004-design/XJTU-Codex-Theme.git";
+const officialRepository = "https://github.com/yistar04/XJTU-Codex-Theme.git";
 const expectedTag = "v0.3.0-rc.3";
 const requiredPinnedFiles = [
   "skills/codex-skin-maker/SKILL.md",
@@ -36,7 +36,7 @@ function githubApi(endpoint) {
 
 function readPinnedFile(relative, revision) {
   const item = githubApi(
-    `repos/jiezeng2004-design/XJTU-Codex-Theme/contents/${relative}?ref=${revision}`,
+    `repos/yistar04/XJTU-Codex-Theme/contents/${relative}?ref=${revision}`,
   );
   assert.equal(item.type, "file", `pinned path must be a file: ${relative}`);
   assert.equal(item.encoding, "base64", `pinned file must use base64 API encoding: ${relative}`);
@@ -54,7 +54,7 @@ assert.equal(tag, expectedTag, "bootstrap and release tests must use the same im
 assert.match(revision, /^[0-9a-f]{40}$/i, "TrustedRevision must be a full 40-character Git SHA");
 assert.match(bootstrap, /-c core\.autocrlf=false clone --depth 1 --branch \$TrustedTag -- \$TrustedRepository \$Destination/,
   "Git bootstrap must clone the trusted tag from the trusted repository");
-assert.match(bootstrap, /codeload\.github\.com\/jiezeng2004-design\/XJTU-Codex-Theme\/zip\/\$TrustedRevision/,
+assert.match(bootstrap, /codeload\.github\.com\/yistar04\/XJTU-Codex-Theme\/zip\/\$TrustedRevision/,
   "ZIP bootstrap must download the same trusted revision");
 assert.match(bootstrap, /Get-Command node\.exe/,
   "ZIP bootstrap must retain a Node.js HTTPS fallback for Windows Schannel failures");
@@ -76,7 +76,7 @@ assert.match(environmentCheck, /\$receipt\.tag/, "environment receipt must valid
 assert.match(environmentCheck, /\$receipt\.revision/, "environment receipt must validate the exact revision");
 
 const tagRef = githubApi(
-  `repos/jiezeng2004-design/XJTU-Codex-Theme/git/ref/tags/${encodeURIComponent(tag)}`,
+  `repos/yistar04/XJTU-Codex-Theme/git/ref/tags/${encodeURIComponent(tag)}`,
 );
 assert.equal(tagRef.object?.type, "commit", "release tag must resolve directly to a commit");
 assert.equal(tagRef.object?.sha, revision, "release tag must resolve to TrustedRevision");

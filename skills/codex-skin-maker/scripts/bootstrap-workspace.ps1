@@ -1,14 +1,14 @@
 [CmdletBinding()]
 param(
     [string]$Destination = (Join-Path ([Environment]::GetFolderPath("MyDocuments")) "Codex-Skin-Maker"),
-    [string]$Repository = "https://github.com/jiezeng2004-design/XJTU-Codex-Theme.git",
+    [string]$Repository = "https://github.com/yistar04/XJTU-Codex-Theme.git",
     [switch]$Update
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$TrustedRepository = "https://github.com/jiezeng2004-design/XJTU-Codex-Theme.git"
+$TrustedRepository = "https://github.com/yistar04/XJTU-Codex-Theme.git"
 $TrustedTag = "v0.3.0-rc.3"
 $TrustedRevision = "c36ed3c0b3f0476f91c8e494eec5a1965c294f79"
 $LegacyRevision = "18404b64791bf7e640e91597df17c1fe287399ac"
@@ -159,7 +159,7 @@ fetch(url, { signal: AbortSignal.timeout(20000) }).then((response) => {
     try {
         $process = Start-Process -FilePath $gh.Source -ArgumentList @(
             "api",
-            "repos/jiezeng2004-design/XJTU-Codex-Theme/zipball/$TrustedRevision"
+            "repos/yistar04/XJTU-Codex-Theme/zipball/$TrustedRevision"
         ) -RedirectStandardOutput $DestinationPath -RedirectStandardError $errorPath -NoNewWindow -Wait -PassThru
     } finally {
         if (Test-Path -LiteralPath $errorPath) {
@@ -235,7 +235,7 @@ if ($gitCommand) {
 $tempRoot = Join-Path ([System.IO.Path]::GetTempPath()) ("CodexSkinMaker-{0}" -f [Guid]::NewGuid().ToString("N"))
 $archive = Join-Path $tempRoot "source.zip"
 $extract = Join-Path $tempRoot "extract"
-$archiveUrl = "https://codeload.github.com/jiezeng2004-design/XJTU-Codex-Theme/zip/$TrustedRevision"
+$archiveUrl = "https://codeload.github.com/yistar04/XJTU-Codex-Theme/zip/$TrustedRevision"
 
 try {
     New-Item -ItemType Directory -Path $tempRoot -Force | Out-Null

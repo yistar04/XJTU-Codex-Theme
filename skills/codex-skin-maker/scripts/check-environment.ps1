@@ -7,7 +7,7 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$TrustedRepository = "https://github.com/jiezeng2004-design/XJTU-Codex-Theme.git"
+$TrustedRepository = "https://github.com/yistar04/XJTU-Codex-Theme.git"
 $TrustedTag = "v0.3.0-rc.3"
 $TrustedRevision = "c36ed3c0b3f0476f91c8e494eec5a1965c294f79"
 
