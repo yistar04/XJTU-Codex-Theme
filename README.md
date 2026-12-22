@@ -28,7 +28,7 @@ XJTU Codex Theme 是一个面向 **Microsoft Store 版 Codex Desktop** 的 Windo
 
 ![Switch between XJTU Codex light and dark themes without restarting](docs/media/xjtu-codex-theme-demo.gif)
 
-[观看高清 MP4 演示](https://github.com/jiezeng2004-design/XJTU-Codex-Theme/releases/latest/download/xjtu-codex-theme-demo.mp4)
+[观看高清 MP4 演示](https://github.com/yistar04/XJTU-Codex-Theme/releases/latest/download/xjtu-codex-theme-demo.mp4)
 
 ## 最快开始
 
@@ -69,7 +69,7 @@ xjtu-theme.cmd disable
 
 ```text
 使用 $skill-installer 安装这个 Skill：
-https://github.com/jiezeng2004-design/XJTU-Codex-Theme/tree/main/skills/codex-skin-maker
+https://github.com/yistar04/XJTU-Codex-Theme/tree/main/skills/codex-skin-maker
 ```
 
 然后把你有权使用的图片交给 Codex：
